@@ -180,7 +180,14 @@ nav a:hover{color:var(--ink)}
 .alt .cert{background:var(--bg)}
 #edu .two>div:last-child{padding-top:27px}
 @media(max-width:760px){#edu .two>div:last-child{padding-top:0}}
-.cert+.cert{margin-top:16px}
+.certs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.certs .cert{padding:18px 16px}
+.certs .cert strong{font-size:clamp(22px,2.4vw,30px);font-stretch:100%;letter-spacing:-.02em;word-break:keep-all}
+.certs .cert p{font-size:14px;line-height:1.5;word-break:keep-all;min-height:4.5em}
+.certs .cert strong{white-space:nowrap}
+@media(min-width:761px) and (max-width:1100px),(max-width:380px){.certs .cert p{min-height:6em}}
+@media(min-width:761px) and (max-width:900px){.certs .cert{padding:16px 12px}.certs .cert p{font-size:13px}}
+@media(max-width:420px){.certs .cert p{font-size:13px}}
 .cert strong{display:block;font:800 clamp(38px,5vw,52px)/1 "Archivo",sans-serif;font-stretch:112%}
 .cert p{margin:8px 0 0;color:var(--mut)}
 .sub{margin-top:40px;margin-bottom:16px}
@@ -201,10 +208,13 @@ nav a:hover{color:var(--ink)}
   <div>
     <h2>자격</h2>
     <p class="lead">IT 실무 기초와 데이터베이스를 자격으로 확인했습니다.</p>
-    <div class="cert"><strong>정보처리기사</strong><p>국가기술자격 · 한국산업인력공단<br>2026.12.18 취득</p></div>
-    <div class="cert"><strong>SQLD</strong><p>SQL 개발자 · 한국데이터산업진흥원<br>2024.06 취득</p></div>
+    <div class="certs">
+      <div class="cert"><strong>정보처리기사</strong><p>국가기술자격<br>한국산업인력공단<br>2026.12.18 취득</p></div>
+      <div class="cert"><strong>SQLD</strong><p>SQL 개발자<br>한국데이터산업진흥원<br>2024.06 취득</p></div>
+      <div class="cert"><strong>1종 대형</strong><p>자동차 운전면허<br>2023.03.10 취득</p></div>
+    </div>
     <h2 class="sub">수상</h2>
-    <div class="cert"><strong>우수상</strong><p>대구대학교 캡스톤디자인 경진대회<br>2024.12</p></div>
+    <div class="certs"><div class="cert"><strong>장려상</strong><p>2025 IT·공학대전<br>대구대학교 IT·공과대학<br>2025.11.25</p></div><div class="cert"><strong>우수상</strong><p>대구대학교<br>캡스톤디자인 경진대회<br>2024.12</p></div></div>
     <h2 class="sub">학력·병역</h2>
     <ul class="kv">
       <li><b>대구대학교 정보통신대학 AI학과</b><small>2020.03 – 2026.02 졸업 · 평점 4.02 (백분위 92.2) · 135학점</small></li>
